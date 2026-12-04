@@ -1,21 +1,28 @@
-<b><color=#50C878>VERSION 1.4.0</color>  |  <color=#b9d3e9>2026/11/11</color></u></b>
+<b><color=#50C878>VERSION 1.5.0</color>  |  <color=#b9d3e9>2026/12/05</color></b>
+
+● クリスマス装飾を追加
+● イルミネーション・小物を追加
+● ライティング・マテリアルを調整
+● オブジェクトシンクの不具合を修正
+
+<b><color=#50C878>VERSION 1.4.0</color>  |  <color=#b9d3e9>2026/11/11</color></b>
 
 ● サイフォンコーヒーギミックの動作を改善
 ● 小物を追加
 
-<b><color=#50C878>VERSION 1.3.3</color>  |  <color=#b9d3e9>2026/04/07</color></u></b>
+<b><color=#50C878>VERSION 1.3.3</color>  |  <color=#b9d3e9>2026/04/07</color></b>
 
 ● ワールド統合メニュー (World Integrated Menu) が消えてしまっていた不具合を修正
 
-<color=#50C878>VERSION 1.3.2</color>  |  <color=#b9d3e9>2026/03/26</color></u></b>
+<b><color=#50C878>VERSION 1.3.2</color>  |  <color=#b9d3e9>2026/03/26</color></b>
 
 ● ワールドメニューの修正
 
-<color=#50C878>VERSION 1.3.1</color>  |  <color=#b9d3e9>2026/02/01</color></u></b>
+<b><color=#50C878>VERSION 1.3.1</color>  |  <color=#b9d3e9>2026/02/01</color></b>
 
 ● Youtubeタブレットコライダーを更に調整/最適化
 
-<color=#50C878>VERSION 1.3.0</color>  |  <color=#b9d3e9>2026/02/01</color></u></b>
+<b><color=#50C878>VERSION 1.3.0</color>  |  <color=#b9d3e9>2026/02/01</color></b>
 
 ● SDKなどの依存アセットを最新版へアップデート
 ● VIZVIDのバージョンを1.5.1に更新
@@ -29,7 +36,7 @@
 
 ● VIP認証機能のアップデート
 
-<color=#50C878>VERSION 1.2.0</color>  |  <color=#b9d3e9>2025/05/29</color></u></b>
+<b><color=#50C878>VERSION 1.2.0</color>  |  <color=#b9d3e9>2025/05/29</color></b>
 　
 ● SDKを3.9.1β1へアップデート
 ● VizvidやVRCLVなどを最新版へアップデート
@@ -39,11 +46,11 @@
 ● VIP:Discord連携以外の解錠方法を廃止
 ● VIP:解錠演出の変更
 
-<color=#50C878>VERSION 1.1.1</color>  |  <color=#b9d3e9>2025/05/29</color></u></b>
+<b><color=#50C878>VERSION 1.1.1</color>  |  <color=#b9d3e9>2025/05/29</color></b>
 　
 ● 電車のトグルスイッチがうまく動作していなかった問題を修正
 
-<color=#50C878>VERSION 1.1.0</color>  |  <color=#b9d3e9>2025/05/29</color></u></b>
+<b><color=#50C878>VERSION 1.1.0</color>  |  <color=#b9d3e9>2025/05/29</color></b>
 　
 ● VRC Volume Light に対応
 ● おやすみゾーン（トラック）を追加
@@ -53,27 +60,27 @@
 ● オーディオリンクとグラフィックセッティングの紐づけを廃止
 ● その他修正
 
-<color=#50C878>VERSION 1.0.0</color>  |  <color=#b9d3e9>2025/04/25</color></u></b>
+<b><color=#50C878>VERSION 1.0.0</color>  |  <color=#b9d3e9>2025/04/25</color></b>
 　
 ● Public Release
 
-<color=#50C878>VERSION 0.4.2</color>  |  <color=#b9d3e9>2025/04/25</color></u></b>
+<b><color=#50C878>VERSION 0.4.2</color>  |  <color=#b9d3e9>2025/04/25</color></b>
 　
 ● ライティングの修正
 
-<color=#50C878>VERSION 0.4.1</color>  |  <color=#b9d3e9>2025/04/24</color></u></b>
+<b><color=#50C878>VERSION 0.4.1</color>  |  <color=#b9d3e9>2025/04/24</color></b>
 　● 階段のモードセレクトが自分以外のプレイヤーに反応してしまうのを修正
   ● 水槽から出るギミックが自分以外のプレイヤーに反応してしまうのを修正
   ● ソーダが遠いテーブルに接触判定してしまう問題を修正
 
-<color=#50C878>VERSION 0.4.0</color>  |  <color=#b9d3e9>2025/04/23</color></u></b>
+<b><color=#50C878>VERSION 0.4.0</color>  |  <color=#b9d3e9>2025/04/23</color></b>
 
   ● サイフォンコーヒーギミックの動作修正(Quest)
   ● オブジェクトシンクの調整
   ● PPSオプションの追加
   ● その他の不具合の修正
 
-<color=#50C878>VERSION 0.3.0</color>  |  <color=#b9d3e9>2025/04/04</color></u></b>
+<b><color=#50C878>VERSION 0.3.0</color>  |  <color=#b9d3e9>2025/04/04</color></b>
 
   ● フィードバックの反映
   ● 不具合の修正
@@ -82,11 +89,11 @@
   ● スポーンタブレットの追加
   ● ObonEasy & StickyTableの導入
 
-<color=#50C878>VERSION 0.2.0</color>  |  <color=#b9d3e9>2025/03/28</color></u></b>
+<b><color=#50C878>VERSION 0.2.0</color>  |  <color=#b9d3e9>2025/03/28</color></b>
 
   ● フィードバックの反映
   ● 不具合の修正
 
-<color=#50C878>VERSION 0.1.0</color>  |  <color=#b9d3e9>2025/03/24</color></u></b>
+<b><color=#50C878>VERSION 0.1.0</color>  |  <color=#b9d3e9>2025/03/24</color></b>
 
   ● FANBOX PreRelease

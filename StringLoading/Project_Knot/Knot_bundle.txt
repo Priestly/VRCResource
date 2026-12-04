@@ -20,17 +20,17 @@ It is addressed to you, from "the other me."
 HashTag:#MirageLetter
 
 @@SECTION:RELEASE@@
-<color=#50C878>VERSION 1.1.0</color>  |  <color=#b9d3e9>2026/05/22</color></u></b>
+<b><color=#50C878>VERSION 1.1.0</color>  |  <color=#b9d3e9>2026/05/22</color></b>
 
   ● 「一緒に作業モード」を実装
       デスクトップウインドウ越しにあなたのアバターと過ごせます。
       デスクにあるタブレットからご利用ください
 
-<color=#50C878>VERSION 1.0.0</color>  |  <color=#b9d3e9>2026/05/01</color></u></b>
+<b><color=#50C878>VERSION 1.0.0</color>  |  <color=#b9d3e9>2026/05/01</color></b>
 
   ● 一般公開
 
-<color=#50C878>VERSION 0.5.0</color>  |  <color=#b9d3e9>2026/04/27</color></u></b>
+<b><color=#50C878>VERSION 0.5.0</color>  |  <color=#b9d3e9>2026/04/27</color></b>
 
   ● Sit判定とスイッチを追加
   ● ミラーを屋上に追加
@@ -42,25 +42,25 @@ HashTag:#MirageLetter
 
 
 
-<color=#50C878>VERSION 0.4.0</color>  |  <color=#b9d3e9>2026/04/24</color></u></b>
+<b><color=#50C878>VERSION 0.4.0</color>  |  <color=#b9d3e9>2026/04/24</color></b>
 
   ●ベータリリース（先行公開）
 
-<color=#50C878>VERSION 0.3.0</color>  |  <color=#b9d3e9>2026/04/22</color></u></b>
+<b><color=#50C878>VERSION 0.3.0</color>  |  <color=#b9d3e9>2026/04/22</color></b>
 
   ● 小物の追加
   ● ライティング調整
   ● WIMメニュー調整
   ● SDKや依存関係を最新版に更新
 
-<color=#50C878>VERSION 0.2.0</color>  |  <color=#b9d3e9>2026/04/21</color></u></b>
+<b><color=#50C878>VERSION 0.2.0</color>  |  <color=#b9d3e9>2026/04/21</color></b>
 
   ● 花の追加
   ● コライダーの調整
   ● Sit判定の追加
   ● ライティングの調整
 
-<color=#50C878>VERSION 0.1.0</color>  |  <color=#b9d3e9>2026/04/19</color></u></b>
+<b><color=#50C878>VERSION 0.1.0</color>  |  <color=#b9d3e9>2026/04/19</color></b>
 
   ● アルファリリース
 
